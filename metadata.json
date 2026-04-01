@@ -1,0 +1,5 @@
+{
+  "name": "Elsa Planes - Virtual Assistant",
+  "description": "A creative and analytical virtual assistant promoting Elsa Planes' professional profile with voice and chat capabilities.",
+  "requestFramePermissions": ["microphone"]
+}
